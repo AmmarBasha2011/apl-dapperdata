@@ -1,20 +1,20 @@
 {
-  "name": "dapperdata",
-  "package": "dapperdata",
-  "version": "1.0.0",
-  "title": "مكتبة dapperdata — مكتبة dapperdata للغة APL للغة APL",
-  "description": "مكتبة dapperdata للغة APL. كلمات عربية للغة APL تلف حزمة dapperdata.",
-  "entry": "dapperdata_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dapperdata"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dapperdata"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dapperdata"
+ "name": "dapperdata",
+ "package": "dapperdata",
+ "version": "1.0.0",
+ "title": "مكتبة dapperdata للغة APL",
+ "description": "مكتبة dapperdata للغة APL. كلمات عربية للغة APL تلف حزمة dapperdata.",
+ "entry": "dapperdata_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dapperdata"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dapperdata"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dapperdata"
 }
