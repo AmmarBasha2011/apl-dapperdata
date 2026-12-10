@@ -3,7 +3,7 @@
  "package": "dapperdata",
  "version": "1.0.0",
  "title": "مكتبة dapperdata للغة APL",
- "description": "مكتبة dapperdata للغة APL. كلمات عربية للغة APL تلف حزمة dapperdata.",
+ "description": "تنسيق ملفات الإعدادات بأسماء عربية: JSON وYAML مع الحفاظ على النصوص.",
  "entry": "dapperdata_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
